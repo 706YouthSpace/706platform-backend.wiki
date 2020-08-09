@@ -1,2 +1,2 @@
-- [Home]()
-  - [项目历程思考]()
+- [Home](https://github.com/706YouthSpace/706platform-backend/wiki)
+  - [项目历程思考](https://github.com/706YouthSpace/706platform-backend/wiki/review)
